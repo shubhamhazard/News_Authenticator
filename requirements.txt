@@ -1,6 +1,10 @@
-langchain-community
-streamlit
+langchain-communitystreamlit
+requests
 python-dotenv
-langchain 
+langchain
+langchain-core
 langchain-ollama
- pydantic
+pydantic
+tavily-python
+transformers
+torch
